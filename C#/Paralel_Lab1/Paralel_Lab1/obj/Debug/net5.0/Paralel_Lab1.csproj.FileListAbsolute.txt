@@ -1,0 +1,16 @@
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.exe
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.deps.json
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.runtimeconfig.json
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.runtimeconfig.dev.json
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.dll
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\ref\Paralel_Lab1.dll
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\bin\Debug\net5.0\Paralel_Lab1.pdb
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.csproj.AssemblyReference.cache
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.AssemblyInfoInputs.cache
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.AssemblyInfo.cs
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.csproj.CoreCompileInputs.cache
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.dll
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\ref\Paralel_Lab1.dll
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.pdb
+C:\Users\riaba\OneDrive\Робочий стіл\Робота\5 курс\Paralel_Lab1\Paralel_Lab1\obj\Debug\net5.0\Paralel_Lab1.genruntimeconfig.cache
